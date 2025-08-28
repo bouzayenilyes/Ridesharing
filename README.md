@@ -63,10 +63,6 @@ Ridesharing is a modern, full-featured ride-hailing platform consisting of three
 - **WebSocket**: ws library
 - **Geolocation**: Geolib for location calculations
 
-## 📱 Screenshots
-
-*(Add screenshots of your application here)*
-
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -242,6 +238,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## 📞 Contact
 
-Your Name - [@your_twitter](https://twitter.com/bouzayenilyes) - email@example.com
+Ilyes Bouzayen - [@ilyesbouzayen](https://x.com/ilyesbouzayen) - ilyesbouzayen@hotmail.com
 
 Project Link: [https://github.com/bouzayenilyes/Ridesharing](https://github.com/bouzayenilyes/Ridesharing)
